@@ -1,0 +1,13 @@
+# Ignore plain text config
+litellm_config.yaml
+
+# But allow the encrypted version
+!litellm_config.enc.yaml
+
+# SQLite DB
+litellm_proxy.db
+
+# Langfuse 2.x installed by nix develop
+.python-libs/
+
+STATUS.md

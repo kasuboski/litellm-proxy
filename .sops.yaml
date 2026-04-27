@@ -1,0 +1,5 @@
+creation_rules:
+  - path_regex: litellm_config(\.enc)?\.yaml$
+    age: >-
+      ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJzR7zD/n14hIPjRWN8lGIj2zSmmFaqBX2Qhf80TOmdQ,
+      ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIG+9mFTZbpCCXPL/D9mhjfqqNCX/4wvZnQVdksUij6G/

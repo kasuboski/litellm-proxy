@@ -1,0 +1,48 @@
+model_list:
+    - model_name: ENC[AES256_GCM,data:8mmybl4=,iv:VH+why/NQUZmkhVcA6MEEWOuTAR+Fvia+oCzw5rHWIs=,tag:1rCGJd+3+XHNG1cWiim1fw==,type:str]
+      litellm_params:
+        model: ENC[AES256_GCM,data:rM0uNfforRk=,iv:vqghvFlg2OL3e8rjCx76q+J5ODHEgGiCVykXxkflgM8=,tag:yPWjr2n40mfGqot6G359zA==,type:str]
+        api_base: ENC[AES256_GCM,data:ufm3D6fzGtOmEgonL2RLkC7Q+TeudLJq6LZTy22c4gJ2ME4=,iv:/g3ldJCwCU+sbUlg49YEs4nJHoN74TPZ3lhfMVcKCJI=,tag:bu/wrrnnS8W894yCcRCqBA==,type:str]
+        api_key: ENC[AES256_GCM,data:B4l3gqsdf/TyRc+UMf3IS1kHAwsCV3+r+Y8anGzu8plFz+8pdCraz+HNoCl42E26xQ==,iv:spZwWDWMP0sdIWMZRg+rslrfXl7gA4eME1a0rNiAqno=,tag:l7mD1kCjQQAPe57BoQZBoA==,type:str]
+    - model_name: ENC[AES256_GCM,data:sqCDS3Ukwn2c+dqlhaSir2L1PtcQ,iv:cM5pxt00i0NTV3B0HRoMkRvzAEx86SUP8oZOGM1CiI0=,tag:58j3g6YuXsb1jn7S3xqeFg==,type:str]
+      litellm_params:
+        model: ENC[AES256_GCM,data:H5du7EaiKz/5ocF87yRCXKg=,iv:WXvHWYDoUoVeqzD4KLCOWfqdLaXUbPT34YfsRw3gUII=,tag:+WAL3fqYHYPABNJKqMKaEg==,type:str]
+        api_base: ENC[AES256_GCM,data:YAL6Nj6/NDQoGEgL6rr5mybnSMHHibNZsJOfl9G9,iv:kBCyG3croY5QVnH0X98Y7sjI+a8IMyxtGw6H+u+lB+0=,tag:FOUD7tISV12hGEOC9IeNtA==,type:str]
+        api_key: ENC[AES256_GCM,data:Yt0fDFRC,iv:kfaPpbZQ5iuc/3VDihS+e/e3esNkwMFZCDeZcyRsS2o=,tag:ZWyeSUD9aeLRu8FEjJncAg==,type:str]
+      model_info:
+        max_tokens: ENC[AES256_GCM,data:jVHWgdQ=,iv:LmMnKJh9TpDSe1s+CJjWuvdl33+mFcGKCslOdtxrxeE=,tag:A8LFXMqYIDwxEncZpfn5ig==,type:int]
+litellm_settings:
+    success_callback:
+        - ENC[AES256_GCM,data:FLCeUT/CAv0=,iv:S3XV7Z2wjMhchGZBuyVrFlduLzENg30g1AV/KG6eDHY=,tag:c04Mie6EtkzybPRoXXbLzg==,type:str]
+    environment_variables:
+        LANGFUSE_SECRET_KEY: ENC[AES256_GCM,data:VN7CiNoqYSEnXJG2MOi6A330/NJMVq6AD9+ipDH2qDeqGQBR+Rs+Kte3,iv:DWdgxbXLxbTtAnInRr8XwSYXvSh9EE951XKjZFDmaQk=,tag:xPTylkivb0LD8PM9kmJ2Fg==,type:str]
+        LANGFUSE_PUBLIC_KEY: ENC[AES256_GCM,data:+a/R/Ot84bJBqvOy8b1hp7lww9N8IP8Lc95VKorJIGvQIegLgCvQ0NfR,iv:lkTvWiNCwx3BJhzlS8+QO+DlqksiVQLaxTLlbTwUZ8U=,tag:VhZM4R6fqi3MwLXFkkUyhQ==,type:str]
+        LANGFUSE_BASE_URL: ENC[AES256_GCM,data:wJdbAKhXTE4BRiAQnuc4YXZn3GlI3ubq/RM=,iv:RnQST5gKkmSNO4HwlKTTkJt3yHIVarOnoHdYyVyXE7E=,tag:4ZcW/lFAtSzEWhdio6xZiA==,type:str]
+general_settings:
+    master_key: ENC[AES256_GCM,data:JEoLUjoYp2VTN+ykM3KH6HV6uy8ySni1Y4/MbdobSzRYvcCv1894DanTE9993gPRREMvLQakXGVg0/1X30O/eA==,iv:aiIhiICyV6Bq3gTb5R/l7fclwkgJpLmoYw2Ff4y0BdU=,tag:i5GYcnLG5u225nP/oBYN8A==,type:str]
+sops:
+    age:
+        - recipient: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJzR7zD/n14hIPjRWN8lGIj2zSmmFaqBX2Qhf80TOmdQ
+          enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IHNzaC1lZDI1NTE5IEN4Q0FYZyA0Qi9r
+            bjE3Uk45ZnR0N2N6cHUwSk5DckRtZ09sdG9zTTlIR1NyTGd6VjBnCjdSeS9OTHlX
+            Y3RmMEdlbVBDeWpHeE5kNDBJVkpTS2NmejlaMytmdmZ3OVEKLS0tIDAxa0dsQlVX
+            Vmszb05GbjlzVWN2RXBlNFVYOHZlTGw1bE1LaGNXTUxjQ3cKL8OKLX+E2FeKOIwg
+            FAKlawY4SUXykexFdKvnTatwVnv8h/OaxcHxmhigR8CCkl19b0Aaw5NoIf72Nlca
+            muZ2EQ==
+            -----END AGE ENCRYPTED FILE-----
+        - recipient: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIG+9mFTZbpCCXPL/D9mhjfqqNCX/4wvZnQVdksUij6G/
+          enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IHNzaC1lZDI1NTE5IGhNU2o4ZyBWZHQ4
+            NStzekVSRGVlZ29GR3JtQndWRkxlM01vN2k3NWVUeS81K2RlYUNzCmJVWWpQRG1t
+            cDR1KzZGYm1nQU5UZ1QyZmtQR2lycjkxZ1hsbGtKTHFEL0UKLS0tIHFBQTVGeEVS
+            OTh4eHcrNXFlRitYdnc3c1lZcjBsRzFtR0FZUFBkQjduNDQK8tsZcEDL+lJiCy0u
+            Z7eSL2knWaFNQV9eAJMfyrREaHaFptKOcYwukNtg6NvF89YD0b4Wr74AHu618XMQ
+            CzBhCA==
+            -----END AGE ENCRYPTED FILE-----
+    lastmodified: "2026-04-26T21:28:58Z"
+    mac: ENC[AES256_GCM,data:TSQEnldeecp/7iWb5rzalrydGc1iUV3/ERNsEOnkPDYRlLrSQNG2CYl5iSUHB6OVFerZNxk87onhn4dlcSTycmhBkqyXzSLD4yFMdNGFzE7jLFmtsEUEG2AraKJhhMS1gsODmX+9V64u7FR6fZMob5lPn6D/Xm6DgIu/20zVvRE=,iv:dbCsvgd/Ks+pAjIq8yex4c5EngODV65qvH7j0kIH+Po=,tag:yuJR6C+uz8xl/3TvWOKwlA==,type:str]
+    unencrypted_suffix: _unencrypted
+    version: 3.10.2
